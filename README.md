@@ -4,7 +4,7 @@ A Python and MySQL-based Driving Licence Management System developed as a **Clas
 
 ## About the Project
 
-This project demonstrates how Python can be connected with MySQL to create a simple database management application.
+This project teaches how Python can be connected with MySQL to create a simple database management application.
 
 It provides a menu-driven interface to register new driving licence records, update existing records, delete records and display stored information.
 
