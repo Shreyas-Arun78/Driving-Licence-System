@@ -1,0 +1,42 @@
+Input :
+
+Record 1 – Shreyas Arun Your record
+
+BR-01-2026-0012345
+Shreyas Arun
+Sanjay Kumar Arun
+Raj Nagar, Patna
+O+
+2010-02-24
+
+
+
+
+Record 3 – Elon Musk
+BR-01-2026-0012347
+Elon Musk
+Errol Musk
+Pretoria, South Africa
+A+
+1971-06-28
+
+
+
+
+Record 5 – Gennady Krotovich
+BR-01-2026-0012349
+Gennady Krotovich
+Alex Krotovich
+Moscow, Russia
+B+
+1995-03-15
+
+
+
+Record 6 – William Lin
+BR-01-2026-0012350
+William Lin
+David Lin
+California, USA
+AB+
+2005-08-19
