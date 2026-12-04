@@ -5,6 +5,8 @@ Roll No.      : 33
 Project Topic : Driving Licence System
 Session       : 2026-2027
 School        : DAV Public School, Khagaul
+Published on  : 4th November , 2026
+Purpose       : Educational Purpose
 
 """
 # DATABASE CONNECTIVITY
