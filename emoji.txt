@@ -1,4 +1,4 @@
-# The following are some emojies that you can use in your project to make your code beautiful :
+# The following are some emojies that you can use in your code to make your ouput beautiful :
 
 Welcome / Header
 
