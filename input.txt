@@ -1,9 +1,9 @@
 Input :
 
-Record 1 – Shreyas Arun Your record
+Record 1 – Your record
 
 BR-01-2026-0012345
-Shreyas Arun
+// 
 Sanjay Kumar Arun
 Raj Nagar, Patna
 O+
